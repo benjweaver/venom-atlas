@@ -25,3 +25,13 @@ describe('url state: minimum danger', () => {
     expect(location.search).toBe('?r=AU')
   })
 })
+
+it('round-trips a supported facet and ignores unknown ones', async () => {
+  history.replaceState(null, '', '/?f=unknown')
+  const state = useUrlState()
+  expect(state.facet).toBe('')
+  state.facet = 'marine'
+  await nextTick()
+  expect(location.search).toBe('?f=marine')
+  expect(useUrlState().facet).toBe('marine')
+})

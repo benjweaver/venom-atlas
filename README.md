@@ -9,6 +9,20 @@ no server, database or API keys, and it deploys anywhere that serves files.
 
 ---
 
+## Exploring the atlas
+
+Type a country, state, province, or region code in the map search. The
+counts reflect the current species filters. The link to the other atlas
+opens the same place.
+
+Search common names, scientific names, or habitat descriptions. The habitat
+menu limits the results to species tagged as marine or freshwater.
+
+Switch between the photo gallery and the list for summaries. Shuffle opens
+a random match. Bookmark a species to find it again in Saved. Bookmarks
+stay in this browser and are left out of shared URLs. Clearing site data
+also clears bookmarks.
+
 ## Running it
 
 ```bash
